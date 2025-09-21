@@ -53,3 +53,5 @@ function sortearAmigo() {
     resultado.innerHTML = `¡El amigo secreto es: ${amigoSecreto}!`;
 }
 
+
+//este es el defiinitivo
